@@ -1,0 +1,10 @@
+### 🖼️ Image Overlay
+- [Главная](Home)
+- [Установка](Installation)
+- [Быстрый старт](Quick-Start)
+- [Режим «Экран»](Screen-Overlay)
+- [Режим «Мир»](World-Overlay)
+- [GIF](GIF)
+- [Горячие клавиши](Hotkeys)
+- [Данные и файлы](Data-and-Files)
+- [FAQ](FAQ)
